@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Chạy chương trình (Main)",
+            "request": "launch",
+            "mainClass": "com.nhom9.yeucau.Main",
+            "cwd": "${workspaceFolder}",
+            "vmArgs": "-Dfile.encoding=UTF-8"
+        },
+        {
+            "type": "java",
+            "name": "Chạy kiểm thử (RequestManagerTest)",
+            "request": "launch",
+            "mainClass": "com.nhom9.yeucau.RequestManagerTest",
+            "cwd": "${workspaceFolder}",
+            "vmArgs": "-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8"
+        }
+    ]
+}

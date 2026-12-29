@@ -1,0 +1,15 @@
+# Chỉ đẩy mã nguồn, không đẩy báo cáo và thuyết trình
+/BaoCao/
+/ThuyetTrinh/
+/REPORT/
+/.vscode/
+
+# macOS
+.DS_Store
+
+# File biên dịch, đóng gói, dữ liệu chạy thử
+bin/
+dist/
+data/
+*.zip
+*.tmp
